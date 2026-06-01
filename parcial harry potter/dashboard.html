@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter</title>
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/d/d4/Hogwarts-Crest.png">
+    <link rel="stylesheet" href="css/style2.css">
+
+    
+</head>
+
+<body>
+
+    <nav>
+        <h1>Harry Potter</h1>
+
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="dashboard.html">Personajes</a></li>
+        </ul>
+    </nav>
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Buscar personaje..."
+        >
+
+        <select id="houseFilter">
+            <option value="">Todas las casas</option>
+            <option value="Gryffindor">Gryffindor</option>
+            <option value="Slytherin">Slytherin</option>
+            <option value="Ravenclaw">Ravenclaw</option>
+            <option value="Hufflepuff">Hufflepuff</option>
+        </select>
+
+        <select id="sortOrder">
+            <option value="asc">Orden A - Z</option>
+            <option value="desc">Orden Z - A</option>
+        </select>
+
+    </section>
+
+    <section id="cards" class="cards"></section>
+
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

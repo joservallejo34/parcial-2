@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter</title>
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/d/d4/Hogwarts-Crest.png">
+    <link rel="stylesheet" href="css/style.css">
+
+   
+</head>
+<body>
+
+    
+    <nav>
+        <h1>Harry Potter</h1>
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#features">Características</a></li>
+            <li><a href="#footer">Footer</a></li>
+            <li><a href="dashboard.html">Personajes</a></li>
+        </ul>
+    </nav>
+
+    
+    <header id="home" class="hero">
+
+        <div class="overlay">
+            <h2>Bienvenidos al Mundo Mágico</h2>
+            <p>
+                Explora personajes, casas, habilidades mágicas y descubre
+                el universo de Hogwarts.
+            </p>
+        </div>
+
+        
+        <section class="login-section">
+            <div class="login-box">
+                <h2>Ingreso a Hogwarts</h2>
+
+                <input 
+                    type="text" 
+                    id="username" 
+                    placeholder="Usuario"
+                >
+
+                <input 
+                    type="password" 
+                    id="password" 
+                    placeholder="Contraseña"
+                >
+
+                <button onclick="login()">Entrar</button>
+
+                <p id="message"></p>
+            </div>
+        </section>
+
+    </header>
+
+    
+    <section id="features" class="features">
+        <h2>Características</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>Casas de Hogwarts</h3>
+                <p>
+                    Conoce Gryffindor, Slytherin, Ravenclaw y Hufflepuff.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Personajes Icónicos</h3>
+                <p>
+                    Explora la historia de Harry, Hermione, Ron y más.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Habilidades Mágicas</h3>
+                <p>
+                    Descubre hechizos, patronus y poderes especiales.
+                </p>
+            </div>
+
+        </div>
+
+        <a href="dashboard.html" class="dashboard-btn">
+            Ir al Dashboard
+        </a>
+    </section>
+
+   
+    <footer id="footer">
+        <p>Harry Potter © 2026 - Proyecto Web</p>
+    </footer>
+
+    <script>
+        function login(){
+            const user = document.getElementById("username").value;
+            const pass = document.getElementById("password").value;
+            const message = document.getElementById("message");
+
+            if(user === "hogwarts" && pass === "1234"){
+                message.innerHTML = "Acceso concedido";
+
+                setTimeout(()=>{
+                    window.location.href = "dashboard.html";
+                },1000);
+
+            }else{
+                message.innerHTML = "Usuario o contraseña incorrectos";
+            }
+        }
+    </script>
+
+</body>
+</html>

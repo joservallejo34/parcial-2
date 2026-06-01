@@ -1,0 +1,44 @@
+[
+  {
+    "name":"Harry Potter",
+    "house":"Gryffindor",
+    "ability":"Patronus",
+    "image":"https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/reportajes/los-personajes-clave-de-harry-potter/harry-potter_/4661804-1-esl-ES/Harry-Potter_.jpg"
+  },
+  {
+    "name":"Hermione Granger",
+    "house":"Gryffindor",
+    "ability":"Hechizos avanzados",
+    "image":"https://upload.wikimedia.org/wikipedia/en/d/d3/Hermione_Granger_poster.jpg"
+  },
+  {
+    "name":"Ron Weasley",
+    "house":"Gryffindor",
+    "ability":"Estrategia",
+    "image":"https://upload.wikimedia.org/wikipedia/en/5/5e/Ron_Weasley_poster.jpg"
+  },
+  {
+    "name":"Draco Malfoy",
+    "house":"Slytherin",
+    "ability":"Duelo mágico",
+    "image":"https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/reportajes/los-personajes-clave-de-harry-potter/draco-malfoy_/4661784-1-esl-ES/Draco-Malfoy_.jpg"
+  },
+  {
+    "name":"Luna Lovegood",
+    "house":"Ravenclaw",
+    "ability":"Percepción mágica",
+    "image":"https://upload.wikimedia.org/wikipedia/en/c/c2/LunaLovegood.jpeg"
+  },
+  {
+    "name":"Severus Snape",
+    "house":"Slytherin",
+    "ability":"Pociones y Oclumancia",
+    "image":"https://upload.wikimedia.org/wikipedia/en/b/b9/Ootp076.jpg"
+  },
+  {
+    "name":"Cedric Diggory",
+    "house":"Hufflepuff",
+    "ability":"Duelo mágico y liderazgo",
+    "image":"https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/reportajes/los-personajes-clave-de-harry-potter/cedric-diggory_/4661993-1-esl-ES/Cedric-Diggory_.jpg"
+  }
+]
